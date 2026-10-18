@@ -10,11 +10,15 @@ This process cannot be described analytically, so scientists study it using nume
 
 Last year, our team developed an N-body simulator. It worked well for planetary systems and galaxies, but the calculations took a long time. Our final simulation, for example, took around 10 hours to complete.
 
-For simulating the Universe, however, we will need to develop a completely new engine, since the physical processes involved in the formation and interaction of large-scale structures are different. Moreover, simulating the Universe with sufficient resolution requires more memory and computing time than a single computer can provide. This makes the task ideal for distributed computing.
+The next logical step would be to parallelize our algorithm across several computing devices and improve the video engine. However, we felt that simply scaling the existing project to a computing cluster would not provide enough scientific and technical challenge for a year-long project. So we decided to think on a larger scale and chose the Universe as the subject of our new simulation.
 
-Existing scientific software packages solve this problem, but they are often very complex, and their distribution mechanisms are hidden inside ready-made frameworks. We propose a compact and transparent simulator in which we implement the logic of space partitioning and data exchange between computers ourselves. This will make it possible to study each step of the process in detail.
+For this project, we will need to develop a completely new engine, since the physical processes involved in the formation of large-scale structures are different. At the same time, simulating the Universe with sufficient resolution requires much more memory and computing time than a single computer can provide. This makes distributed computing a natural part of the project.
 
-As a result, the project will combine a real physics problem with the study of distributed computing, computer networking, and the analysis of the time spent on different stages of calculations.
+The scale of the problem also gives us enough room to explore the technical side of the project over the whole year: we will need to develop the new simulation engine, divide the computational space between several machines, and implement data exchange between them.
+
+Existing scientific software packages already solve these problems, but they are often very complex, and their distribution mechanisms are hidden inside ready-made frameworks. We propose a compact and transparent simulator in which we implement the logic of space partitioning and data exchange between computers ourselves. This will allow us to study each part of the system in detail.
+
+As a result, the project will combine a real physics problem with the study of distributed computing, computer networking, and the analysis of the time spent on different stages of the calculations.
 ## Goal
 
 Our goal is to develop a distributed simulator of the large-scale structure of the Universe in C++.
