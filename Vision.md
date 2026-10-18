@@ -10,16 +10,11 @@ This process cannot be described analytically, so scientists study it using nume
 
 Last year, our team developed an N-body simulator. It worked well for planetary systems and galaxies, but the calculations took a long time. Our final simulation, for example, took around 10 hours to complete.
 
-The next logical step would be to parallelize our algorithm across several computing devices and improve the video engine. However, scaling the simulator to a computing cluster does not offer the level of scientific and technical challenge expected from a year-long project.
-
-Therefore, we decided to look at a much larger scale and chose the Universe as the object of our simulation.
-
-Simulating the Universe with sufficient resolution requires more memory and computing time than a single computer can provide. This makes the task ideal for distributed computing.
+For simulating the Universe, however, we will need to develop a completely new engine, since the physical processes involved in the formation and interaction of large-scale structures are different. Moreover, simulating the Universe with sufficient resolution requires more memory and computing time than a single computer can provide. This makes the task ideal for distributed computing.
 
 Existing scientific software packages solve this problem, but they are often very complex, and their distribution mechanisms are hidden inside ready-made frameworks. We propose a compact and transparent simulator in which we implement the logic of space partitioning and data exchange between computers ourselves. This will make it possible to study each step of the process in detail.
 
 As a result, the project will combine a real physics problem with the study of distributed computing, computer networking, and the analysis of the time spent on different stages of calculations.
-
 ## Goal
 
 Our goal is to develop a distributed simulator of the large-scale structure of the Universe in C++.
