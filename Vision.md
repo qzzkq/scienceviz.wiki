@@ -1,4 +1,4 @@
-# Name: Distributed Modeling of the Cosmic Web
+# Science Viz
 
 ## Introduction
 
