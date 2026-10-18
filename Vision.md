@@ -1,4 +1,4 @@
-# Science Viz
+# CosmicViz
 
 ## Introduction
 
